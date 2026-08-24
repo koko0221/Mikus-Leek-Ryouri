@@ -2,7 +2,8 @@
 [繁體中文](README.md) | 简体中文 | [日本语](README.ja_jp.md) | [English](README.en_us.md)
 
 ![NeoForge](https://img.shields.io/badge/NeoForge-26.2%20%7C%2026.1.2%20%7C%201.21.1-orange)<br>
-[![CurseForge Download](https://img.shields.io/curseforge/dt/1628879?logo=curseforge&label=CurseForge&color=F16436)](https://www.curseforge.com/minecraft/mc-mods/mikus-leek-ryouri)<br>
+[![CurseForge Download](https://img.shields.io/curseforge/dt/1628879?logo=curseforge&label=CurseForge&color=F16436)](https://www.curseforge.com/minecraft/mc-mods/mikus-leek-ryouri)
+[![Modrinth Downloads](https://img.shields.io/modrinth/dt/u6GRCEOq?logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/u6GRCEOq)<br>
 ![Code License](https://img.shields.io/badge/code-LGPL--3.0-blue)
 ![Assets License](https://img.shields.io/badge/assets-CC%20BY--NC--SA%204.0-lightgrey)
 ![Character](https://img.shields.io/badge/Hatsune%20Miku-PCL-ff69b4)
