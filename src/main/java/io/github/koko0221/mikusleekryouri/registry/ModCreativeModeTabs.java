@@ -2,12 +2,15 @@ package io.github.koko0221.mikusleekryouri.registry;
 
 import io.github.koko0221.mikusleekryouri.MikusLeekRyouri;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -24,7 +27,6 @@ public class ModCreativeModeTabs {
                     MikusLeekRyouri.MODID,
                     "miku"
             );
-
 
 
     public static void register(
@@ -133,6 +135,51 @@ public class ModCreativeModeTabs {
                                         output.accept(
                                                 ModItems.YAMINABE.get()
                                         );
+
+                                        // 初音水（一般藥水）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音水（飛濺藥水）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.SPLASH_POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音水（滯留藥水）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.LINGERING_POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音蔥畫（1.21.1 用 ENTITY_DATA + CustomData 指定變體）
+                                        ItemStack paintingStack =
+                                                new ItemStack(Items.PAINTING);
+
+                                        net.minecraft.nbt.CompoundTag paintingTag =
+                                                new net.minecraft.nbt.CompoundTag();
+
+                                        paintingTag.putString(
+                                                "variant",
+                                                MikusLeekRyouri.MODID + ":painting_miku_leek"
+                                        );
+
+                                        paintingStack.set(
+                                                DataComponents.ENTITY_DATA,
+                                                net.minecraft.world.item.component.CustomData.of(
+                                                        paintingTag
+                                                )
+                                        );
+
+                                        output.accept(paintingStack);
                                     }
                                 )
 
