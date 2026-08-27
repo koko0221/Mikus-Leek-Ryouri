@@ -2,12 +2,17 @@ package io.github.koko0221.mikusleekryouri.registry;
 
 import io.github.koko0221.mikusleekryouri.MikusLeekRyouri;
 
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionContents;
+import net.minecraft.world.entity.decoration.painting.PaintingVariant;
 
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
@@ -23,6 +28,17 @@ public class ModCreativeModeTabs {
             Identifier.fromNamespaceAndPath(
                     MikusLeekRyouri.MODID,
                     "miku"
+            );
+
+
+    // 初音蔥畫 PaintingVariant 的 ResourceKey
+    private static final ResourceKey<PaintingVariant> PAINTING_MIKU_LEEK =
+            ResourceKey.create(
+                    Registries.PAINTING_VARIANT,
+                    Identifier.fromNamespaceAndPath(
+                            MikusLeekRyouri.MODID,
+                            "painting_miku_leek"
+                    )
             );
 
 
@@ -133,6 +149,51 @@ public class ModCreativeModeTabs {
                                         output.accept(
                                                 ModItems.YAMINABE.get()
                                         );
+
+                                        // 初音水（原版藥水系統 + 自訂 Potion）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音水（飛濺藥水）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.SPLASH_POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音水（滯留藥水）
+                                        output.accept(
+                                                PotionContents.createItemStack(
+                                                        Items.LINGERING_POTION,
+                                                        ModPotions.MIKU_WATER
+                                                )
+                                        );
+
+                                        // 初音蔥畫（原版畫作系統 + 自訂 PaintingVariant）
+                                        ItemStack paintingStack =
+                                                new ItemStack(Items.PAINTING);
+
+                                        params.holders()
+                                                .lookup(Registries.PAINTING_VARIANT)
+                                                .flatMap(
+                                                        registry -> registry.get(
+                                                                PAINTING_MIKU_LEEK
+                                                        )
+                                                )
+                                                .ifPresent(
+                                                        holder ->
+                                                                paintingStack.set(
+                                                                        DataComponents.PAINTING_VARIANT,
+                                                                        holder
+                                                                )
+                                                );
+
+                                        output.accept(paintingStack);
                                     }
                                 )
 
