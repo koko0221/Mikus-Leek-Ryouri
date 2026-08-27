@@ -36,7 +36,8 @@ public class AddLeekSeedsModifier extends LootModifier {
     public static final MapCodec<AddLeekSeedsModifier> CODEC =
             RecordCodecBuilder.mapCodec(
                     instance -> LootModifier.codecStart(instance)
-                            .apply(instance, AddLeekSeedsModifier::new)
+                            .apply(instance, (conditions, priority) -> 
+                                    new AddLeekSeedsModifier(conditions, priority))
             );
 
 
@@ -66,18 +67,7 @@ public class AddLeekSeedsModifier extends LootModifier {
                     ZOMBIE_VILLAGER
             );
 
-
-    // =========================
-    // Modifier Priority
-    // =========================
-    //
-    // Higher priority is applied first.
-    //
-    // 1000 is NeoForge's typical default priority.
-    //
-    private static final int PRIORITY = 1000;
-
-
+            
     // =========================
     // Shipwreck Supply
     //
