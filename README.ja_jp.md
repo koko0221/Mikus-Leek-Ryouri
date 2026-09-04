@@ -1,4 +1,4 @@
-# 初音のネギ料理
+# ミクのネギ料理
 [繁體中文](README.md) | [简体中文](README.zh_cn.md) | 日本語 | [English](README.en_us.md)
 
 ![NeoForge](https://img.shields.io/badge/NeoForge-26.2%20%7C%2026.1.2%20%7C%201.21.1-orange)<br>
@@ -9,7 +9,7 @@
 ![Character](https://img.shields.io/badge/Hatsune%20Miku-PCL-ff69b4)
 
 ## 概要：
-『初音のネギ料理』は、「初音ミク」と「ネギ」をテーマにした料理系MODです。<br>
+『ミクのネギ料理』は、「初音ミク」と「ネギ」をテーマにした料理系MODです。<br>
 バニラ要素をベースに拡張し、「ネギ」に関連する作物、料理、武器、ポーション、効果など、さまざまなコンテンツを追加しています……もちろん、たくさんの小ネタやイースターエッグも含まれています！
 
 ## よくある質問：
