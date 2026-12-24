@@ -52,7 +52,7 @@ public class ModItems {
             ITEMS.register(
                     "baked_leek",
                     () -> new Item(
-                            food(2, 0.1F)
+                            food(2, 0.3F)
                     )
             );
 
@@ -70,7 +70,7 @@ public class ModItems {
             ITEMS.register(
                     "leek_salmon",
                     () -> new Item(
-                            food(7, 0.8F)
+                            food(8, 0.8F)
                     )
             );
 
@@ -90,7 +90,7 @@ public class ModItems {
             ITEMS.register(
                     "leek_chicken",
                     () -> new Item(
-                            food(7, 0.6F)
+                            food(8, 0.6F)
                     )
             );
 
@@ -100,7 +100,7 @@ public class ModItems {
             ITEMS.register(
                     "golden_leek",
                     () -> new Item(
-                            food(4, 1.2F)
+                            food(6, 1.2F)
                     )
             );
 
@@ -121,7 +121,7 @@ public class ModItems {
             ITEMS.register(
                     "leek_stir_fried_mutton",
                     () -> new ContainerFoodItem(
-                            food(7, 0.8F),
+                            food(8, 0.8F),
                             Items.BOWL
                     )
             );
@@ -132,7 +132,7 @@ public class ModItems {
             ITEMS.register(
                     "leek_pork_chop",
                     () -> new Item(
-                            food(9, 0.8F)
+                            food(10, 0.8F)
                     )
             );
 
@@ -142,7 +142,7 @@ public class ModItems {
             ITEMS.register(
                     "leek_steak",
                     () -> new Item(
-                            food(9, 0.8F)
+                            food(10, 0.8F)
                     )
             );
 

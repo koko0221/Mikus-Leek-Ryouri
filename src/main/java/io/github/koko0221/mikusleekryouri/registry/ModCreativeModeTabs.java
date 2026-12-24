@@ -62,8 +62,8 @@ public class ModCreativeModeTabs {
                         CreativeModeTab.builder()
 
                                 .title(
-                                    net.minecraft.network.chat.Component.literal(
-                                            "Miku's Leek Ryouri"
+                                    net.minecraft.network.chat.Component.translatable(
+                                            "itemGroup.mikusleekryouri"
                                     )
                                 )
 
