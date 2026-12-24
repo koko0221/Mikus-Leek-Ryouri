@@ -30,31 +30,31 @@ public class ModItems {
             ITEMS.register("leek_bundle", () -> new BlockItem(ModBlocks.LEEK_BUNDLE.get(), new Item.Properties()));
 
     public static final RegistryObject<Item> BAKED_LEEK =
-            ITEMS.register("baked_leek", () -> new Item(food(2, 0.1F)));
+            ITEMS.register("baked_leek", () -> new Item(food(2, 0.3F)));
 
     public static final RegistryObject<Item> LEEK_SALMON =
-            ITEMS.register("leek_salmon", () -> new Item(food(7, 0.8F)));
+            ITEMS.register("leek_salmon", () -> new Item(food(8, 0.8F)));
 
     public static final RegistryObject<Item> LEEK_BREAD =
             ITEMS.register("leek_bread", () -> new Item(food(6, 0.6F)));
 
     public static final RegistryObject<Item> LEEK_CHICKEN =
-            ITEMS.register("leek_chicken", () -> new Item(food(7, 0.6F)));
+            ITEMS.register("leek_chicken", () -> new Item(food(8, 0.6F)));
 
     public static final RegistryObject<Item> GOLDEN_LEEK =
-            ITEMS.register("golden_leek", () -> new Item(food(4, 1.2F)));
+            ITEMS.register("golden_leek", () -> new Item(food(6, 1.2F)));
 
     public static final RegistryObject<Item> LEEK_PORK_CHOP =
-            ITEMS.register("leek_pork_chop", () -> new Item(food(9, 0.8F)));
+            ITEMS.register("leek_pork_chop", () -> new Item(food(10, 0.8F)));
 
     public static final RegistryObject<Item> LEEK_STEAK =
-            ITEMS.register("leek_steak", () -> new Item(food(9, 0.8F)));
+            ITEMS.register("leek_steak", () -> new Item(food(10, 0.8F)));
 
     public static final RegistryObject<Item> LEEK_RAMEN =
             ITEMS.register("leek_ramen", () -> new ContainerFoodItem(food(12, 0.8F), Items.BOWL));
 
     public static final RegistryObject<Item> LEEK_STIR_FRIED_MUTTON =
-            ITEMS.register("leek_stir_fried_mutton", () -> new ContainerFoodItem(food(7, 0.8F), Items.BOWL));
+            ITEMS.register("leek_stir_fried_mutton", () -> new ContainerFoodItem(food(8, 0.8F), Items.BOWL));
 
     public static final RegistryObject<Item> YAMINABE =
             ITEMS.register("yaminabe", () -> new ContainerFoodItem(
