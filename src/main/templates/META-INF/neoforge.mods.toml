@@ -36,11 +36,11 @@ iconFile="mikusleekryouri.png"
 #credits="" #optional
 
 # The authors of the mod, displayed in the mod UI (optional)
-authors="koko0221, Mr.羊"
+authors="koko0221, Mr.Yang"
 
 # The description text for the mod (multi line!) (#mandatory)
 description='''
-一個以「初音未來」與「蔥」為主題發想的料理模組。
+A cooking mod inspired by Hatsune Miku and Leek.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.
