@@ -22,7 +22,7 @@ public class ModCreativeModeTabs {
 
     public static final RegistryObject<CreativeModeTab> MIKU_TAB =
             TABS.register("miku", () -> CreativeModeTab.builder()
-                    .title(Component.literal("Miku's Leek Ryouri"))
+                    .title(Component.translatable("itemGroup.mikusleekryouri"))
                     .icon(() -> new ItemStack(ModItems.LEEK.get()))
                     .displayItems((params, output) -> {
                         output.accept(ModItems.LEEK.get());
