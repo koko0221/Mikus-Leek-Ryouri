@@ -1,7 +1,8 @@
 # Miku's Leek Ryouri 
 [繁體中文](README.md) | [简体中文](README.zh_cn.md) | [日本語](README.ja_jp.md) | English
 
-![NeoForge](https://img.shields.io/badge/NeoForge-26.2%20%7C%2026.1.2%20%7C%201.21.1-orange)<br>
+![Forge](https://img.shields.io/badge/Forge-1.20.1-26303D)
+![NeoForge](https://img.shields.io/badge/NeoForge-26.3%20%7C%2026.2%20%7C%2026.1.2%20%7C%201.21.1-orange)<br>
 [![CurseForge Download](https://img.shields.io/curseforge/dt/1628879?logo=curseforge&label=CurseForge&color=F16436)](https://www.curseforge.com/minecraft/mc-mods/mikus-leek-ryouri)
 [![Modrinth Downloads](https://img.shields.io/modrinth/dt/u6GRCEOq?logo=modrinth&label=Modrinth&color=00AF5C)](https://modrinth.com/mod/u6GRCEOq)<br>
 ![Code License](https://img.shields.io/badge/code-LGPL--3.0-blue)
@@ -33,6 +34,6 @@ Content derived from the Hatsune Miku character is published under the
 
 <div align="center">
   
-![mikus-leek-ryouri](https://count.getloli.com/@mikus-leek-ryouri?name=mikus-leek-ryouri&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
+![mikus-leek-ryouri](https://count.getloli.com/@mikus-leek-ryouri?name=mikus-leek-ryouri&theme=gelbooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=0)
 
 </div>

@@ -41,7 +41,7 @@ public class MikusLeekRyouri {
         ModEffects.register(modEventBus);
         ModPotions.register(modEventBus);
         ModLootModifiers.register(modEventBus);
-        
+
         // Register the custom creative mode tab
         ModCreativeModeTabs.register(modEventBus);
 
@@ -49,9 +49,9 @@ public class MikusLeekRyouri {
         NeoForge.EVENT_BUS.register(this);
 
 
-        // Config
+        // Config (NeoForge 26.3: COMMON -> LOCAL)
         modContainer.registerConfig(
-                ModConfig.Type.COMMON,
+                ModConfig.Type.LOCAL,
                 Config.SPEC
         );
     }
@@ -62,7 +62,7 @@ public class MikusLeekRyouri {
         LOGGER.info("Miku's Leek Ryouri common setup loaded!");
 
         event.enqueueWork(() -> {
-});
+        });
 
     }
 

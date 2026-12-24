@@ -31,7 +31,7 @@ public class ModBlocks {
                         .randomTicks()
                         .instabreak()
                         .sound(SoundType.CROP)
-                        .pushReaction(PushReaction.DESTROY)
+                        .pushReaction(PushReaction.POPPED) // 26.3: DESTROY -> POPPED
         );
 
 
