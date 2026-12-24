@@ -63,7 +63,7 @@ public class ModItems {
                             .food(
                                     new FoodProperties.Builder()
                                             .nutrition(2)
-                                            .saturationModifier(0.1F)
+                                            .saturationModifier(0.3F)
                                             .build()
                             )
             );
@@ -77,7 +77,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(7)
+                                            .nutrition(8)
                                             .saturationModifier(0.8F)
                                             .build()
                             )
@@ -107,7 +107,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(7)
+                                            .nutrition(8)
                                             .saturationModifier(0.6F)
                                             .build()
                             )
@@ -122,7 +122,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(4)
+                                            .nutrition(6)
                                             .saturationModifier(1.2F)
                                             .build()
                             )
@@ -160,7 +160,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(7)
+                                            .nutrition(8)
                                             .saturationModifier(0.8F)
                                             .build()
                             )
@@ -175,7 +175,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(9)
+                                            .nutrition(10)
                                             .saturationModifier(0.8F)
                                             .build()
                             )
@@ -190,7 +190,7 @@ public class ModItems {
                     () -> new Item.Properties()
                             .food(
                                     new FoodProperties.Builder()
-                                            .nutrition(9)
+                                            .nutrition(10)
                                             .saturationModifier(0.8F)
                                             .build()
                             )
