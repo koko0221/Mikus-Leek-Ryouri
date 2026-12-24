@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "mikusleekryouri:leek"
+  },
+  "result": "mikusleekryouri:baked_leek",
+  "experience": 0.1,
+  "cookingtime": 100
+}

@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "GGG",
+    "GLG",
+    "GGG"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_nugget"
+    },
+    "L": {
+      "item": "mikusleekryouri:leek"
+    }
+  },
+  "result": {
+    "item": "mikusleekryouri:golden_leek",
+    "count": 1
+  }
+}

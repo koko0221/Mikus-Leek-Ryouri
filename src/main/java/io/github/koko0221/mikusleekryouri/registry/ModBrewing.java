@@ -1,38 +1,50 @@
 package io.github.koko0221.mikusleekryouri.registry;
 
-
 import io.github.koko0221.mikusleekryouri.MikusLeekRyouri;
-
+import net.minecraftforge.eventbus.api.SubscribeEvent;
+import net.minecraftforge.fml.common.Mod;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.Potion;
+import net.minecraft.world.item.alchemy.PotionUtils;
 import net.minecraft.world.item.alchemy.Potions;
+import net.minecraftforge.common.brewing.BrewingRecipeRegistry;
+import net.minecraftforge.common.brewing.IBrewingRecipe;
+import net.minecraftforge.fml.event.lifecycle.FMLCommonSetupEvent;
 
-import net.neoforged.bus.api.SubscribeEvent;
-import net.neoforged.fml.common.EventBusSubscriber;
-import net.neoforged.neoforge.event.brewing.RegisterBrewingRecipesEvent;
-
-
-@EventBusSubscriber(modid = MikusLeekRyouri.MODID)
+@Mod.EventBusSubscriber(modid = MikusLeekRyouri.MODID, bus = Mod.EventBusSubscriber.Bus.MOD)
 public class ModBrewing {
 
-
     @SubscribeEvent
-    public static void registerBrewing(
-            RegisterBrewingRecipesEvent event
-    ){
+    public static void registerBrewing(FMLCommonSetupEvent event) {
+        event.enqueueWork(() -> {
+            addMix(Potions.WATER, Potions.MUNDANE);
+            addMix(Potions.AWKWARD, ModPotions.MIKU_WATER.get());
+        });
+    }
 
-        // 水瓶 + 蔥 = 平凡藥水
-        event.getBuilder().addMix(
-                Potions.WATER,
-                ModItems.LEEK.get(),
-                Potions.MUNDANE
-        );
+    private static void addMix(Potion from, Potion to) {
+        BrewingRecipeRegistry.addRecipe(new IBrewingRecipe() {
+            @Override
+            public boolean isInput(ItemStack input) {
+                boolean isBottle = input.is(Items.POTION)
+                        || input.is(Items.SPLASH_POTION)
+                        || input.is(Items.LINGERING_POTION);
+                return isBottle && PotionUtils.getPotion(input) == from;
+            }
 
+            @Override
+            public boolean isIngredient(ItemStack ingredient) {
+                return ingredient.is(ModItems.LEEK.get());
+            }
 
-        // 粗製藥水 + 蔥 = 初音水
-        event.getBuilder().addMix(
-                Potions.AWKWARD,
-                ModItems.LEEK.get(),
-                ModPotions.MIKU_WATER
-        );
-
+            @Override
+            public ItemStack getOutput(ItemStack input, ItemStack ingredient) {
+                if (!isInput(input) || !isIngredient(ingredient)) {
+                    return ItemStack.EMPTY;
+                }
+                return PotionUtils.setPotion(new ItemStack(input.getItem()), to);
+            }
+        });
     }
 }

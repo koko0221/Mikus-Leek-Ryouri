@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " L ",
+    "WWW"
+  ],
+  "key": {
+    "W": {
+      "item": "minecraft:wheat"
+    },
+    "L": {
+      "item": "mikusleekryouri:leek"
+    }
+  },
+  "result": {
+    "item": "mikusleekryouri:leek_bread",
+    "count": 1
+  }
+}

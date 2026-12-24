@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "mikusleekryouri:leek"
+    },
+    {
+      "type": "forge:partial_nbt",
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"mikusleekryouri:miku_water\"}"
+    }
+  ],
+  "result": {
+    "item": "mikusleekryouri:miku_leek_sword",
+    "count": 1
+  }
+}
