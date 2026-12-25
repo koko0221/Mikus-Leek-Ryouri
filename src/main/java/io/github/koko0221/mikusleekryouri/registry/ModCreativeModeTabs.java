@@ -167,6 +167,8 @@ public class ModCreativeModeTabs {
                                         net.minecraft.nbt.CompoundTag paintingTag =
                                                 new net.minecraft.nbt.CompoundTag();
 
+                                        // 加上畫作的ID防止玩家從創作模式拿取斷線
+                                        paintingTag.putString("id", "minecraft:painting"); 
                                         paintingTag.putString(
                                                 "variant",
                                                 MikusLeekRyouri.MODID + ":painting_miku_leek"
